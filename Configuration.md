@@ -1,5 +1,3 @@
-# Configuration
-
 QtPhotobox is configured in a file called "settings.ini" which can be found in a subfolder in the user's home directory: `~/.qtphotobox/settings.ini`. This file can be fully configured using the GUI. However, some of the settings, especially the picture modification options, need explanation.
 
 ## Picture Processing
